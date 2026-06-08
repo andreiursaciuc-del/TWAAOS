@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+backend/app.db
+frontend/node_modules/
+frontend/dist/
+data/
+.venv/
+backend/data/sqlite/*.db
+backend/docs/
+backend/backend_run.log
+backend/backend_run.err
+frontend/frontend_run.log
+frontend/frontend_run.err
+frontend/.env.local
